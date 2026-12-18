@@ -1,0 +1,33 @@
+{
+  "area": [
+    {
+      "height": 51,
+      "width": 152,
+      "xpos": 436,
+      "ypos": 89,
+      "type": "match"
+    },
+    {
+      "height": 51,
+      "type": "match",
+      "ypos": 319,
+      "xpos": 475,
+      "width": 113
+    },
+    {
+      "ypos": 611,
+      "type": "match",
+      "width": 117,
+      "xpos": 479,
+      "click_point": {
+        "ypos": 12.5,
+        "xpos": 58.5
+      },
+      "height": 25
+    }
+  ],
+  "properties": [],
+  "tags": [
+    "openqa-present-test"
+  ]
+}
