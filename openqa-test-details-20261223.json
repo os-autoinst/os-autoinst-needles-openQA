@@ -1,0 +1,16 @@
+{
+  "area": [
+    {
+      "ypos": 279,
+      "xpos": 55,
+      "height": 37,
+      "type": "match",
+      "width": 111,
+      "match": 80
+    }
+  ],
+  "properties": [],
+  "tags": [
+    "openqa-test-details"
+  ]
+}
