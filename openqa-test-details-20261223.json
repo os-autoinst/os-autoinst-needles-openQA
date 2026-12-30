@@ -1,11 +1,11 @@
 {
   "area": [
     {
-      "ypos": 279,
-      "xpos": 55,
-      "height": 37,
+      "xpos": 54,
+      "ypos": 238,
+      "width": 46,
+      "height": 16,
       "type": "match",
-      "width": 111,
       "match": 80
     }
   ],
